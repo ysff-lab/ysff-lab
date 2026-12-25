@@ -2,6 +2,17 @@
 
 Solo-built automated publishing pipeline for Amazon KDP coloring books, running locally in Morocco.
 
+## Screenshots
+
+![Brain control room](images/brain-control-room.png)
+
+Sample pages generated locally and passed by QC:
+
+![Moth page](images/page-moth.png)
+![Hamster page](images/page-hamster.png)
+
+See [ARCHITECTURE.md](ARCHITECTURE.md) and [examples/niche_scoring.py](examples/niche_scoring.py).
+
 ## What it does
 - Niche research: kdp-finder, a custom Amazon market-research tool (Python engine, Brave extension, SQLite) that scores coloring-book niches by demand, competition and feasibility.
 - Multi-agent production (Hermes): director, scout, scribe, compliance and critic agents plan each book, write scenes and prompts, and enforce quality gates.
