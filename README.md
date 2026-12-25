@@ -20,6 +20,17 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) and [examples/niche_scoring.py](examples/
 - Brain dashboard: one-page control room showing every agent, the model it is actually running, production progress and approval gates.
 - Also built: lkwamanji, a Discord music bot (YouTube playback + soundboard) used daily by a community server.
 
+## Tools
+
+`tools/page_qc.py` — quality gate for line-art pages: checks resolution, white background, grey shading, ink coverage and border cropping before vision-model QC.
+
+```bash
+pip install pillow
+python tools/page_qc.py images/page-moth.png images/page-hamster.png
+```
+
+MIT licensed — see [LICENSE](LICENSE).
+
 ## Stack
 Python, FastAPI, SQLite, ComfyUI, local LLMs + API models, Discord.py
 
