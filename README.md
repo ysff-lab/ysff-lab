@@ -1,16 +1,16 @@
-## Hi there 👋
+# KDP AI Pipeline
 
-<!--
-**ysff-lab/ysff-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Solo-built automated publishing pipeline for Amazon KDP coloring books, running locally in Morocco.
 
-Here are some ideas to get you started:
+## What it does
+- Niche research: kdp-finder, a custom Amazon market-research tool (Python engine, Brave extension, SQLite) that scores coloring-book niches by demand, competition and feasibility.
+- Multi-agent production (Hermes): director, scout, scribe, compliance and critic agents plan each book, write scenes and prompts, and enforce quality gates.
+- Local GPU generation: ComfyUI on an RTX 3070 generates bold-and-easy line-art pages; every page passes automated + vision-model QC, rejects are redone.
+- Brain dashboard: one-page control room showing every agent, the model it is actually running, production progress and approval gates.
+- Also built: lkwamanji, a Discord music bot (YouTube playback + soundboard) used daily by a community server.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+Python, FastAPI, SQLite, ComfyUI, local LLMs + API models, Discord.py
+
+## Status
+First gothic bold-and-easy coloring book in production (40 pages, strict QC). Source code is private for now; this page documents the project.
